@@ -1,0 +1,23 @@
+<div class="assignment-list">
+  <h2>Submitted Assignments</h2>
+  <button (click)="fetchAssignments()">Refresh</button>
+
+  <table>
+    <tr>
+      <th>Title</th>
+      <th>Description</th>
+      <th>Student</th>
+      <th>Class</th>
+      <th>File</th>
+    </tr>
+    <tr *ngFor="let assignment of assignments">
+      <td>{{ assignment.title }}</td>
+      <td>{{ assignment.description }}</td>
+      <td>{{ assignment.username }}</td>
+      <td>{{ assignment.className }}</td>
+      <td>
+        <button (click)="downloadFile(assignment.id)">Download</button>
+      </td>
+    </tr>
+  </table>
+</div>

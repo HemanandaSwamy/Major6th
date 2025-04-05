@@ -1,0 +1,17 @@
+<div class="class-container">
+  <h2 *ngIf="role=='TEACHER'">Create a New Class</h2>
+  <h2 *ngIf="role=='STUDENT'">Join a Class</h2>
+
+  <!-- Show the unique key -->
+  <div *ngIf="uniqueKey && role=='TEACHER'" class="key-container">
+    <p><strong>Generated Key:</strong> <span class="key-text">{{ uniqueKey }}</span></p>
+    <button class="copy-btn" (click)="copyKey()">Copy Key</button>
+  </div>
+
+  <!-- Input for class name -->
+  <label *ngIf="role=='TEACHER'" for="className" class="label">Class Name:</label>
+  <label *ngIf="role=='STUDENT'" for="className" class="label">Class Code:</label>
+  <input type="text" id="className" [(ngModel)]="className" placeholder="Enter Class Detail" class="input-field">
+
+  <button class="submit-btn" (click)="createClass()">Submit Class</button>
+</div>

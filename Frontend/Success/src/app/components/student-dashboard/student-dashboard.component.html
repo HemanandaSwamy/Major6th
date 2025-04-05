@@ -1,0 +1,14 @@
+<div class="navbar">
+  <button (click)="logout()">Logout</button>
+</div>
+
+<div class="container">
+  <div class="sidebar">
+    <button routerLink="./home" routerLinkActive="active">Home</button>
+    <button routerLink="./assignments" routerLinkActive="active">Assignments</button>
+  </div>
+
+  <div class="content">
+    <router-outlet></router-outlet>
+  </div>
+</div>

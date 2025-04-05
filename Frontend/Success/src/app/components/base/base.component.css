@@ -1,0 +1,36 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 5vh;
+  background: linear-gradient(135deg, #f4f0f0, #6d28d9);
+}
+
+.login-containers {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 5vh;
+
+}
+.login{
+  font-size: 64px;
+  font-weight: bold;
+}
+
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #eeeef1;
+  color: black;
+  border: none;
+  border-radius: 50px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out;
+}
+
+button:hover {
+  background: #cab738;
+}

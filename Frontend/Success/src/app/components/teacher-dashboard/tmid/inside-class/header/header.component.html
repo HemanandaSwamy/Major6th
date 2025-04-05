@@ -1,0 +1,16 @@
+<header class="header">
+  <div class="left-section">
+    <img src="/cat.png" alt="Logo" class="logo" />
+    <span class="teacher-name" ><button class="Yoyo" routerLink="/teacher-dashboard">YoYo ClassRoom</button> > {{className}}</span>
+  </div>
+
+  <div class="right-section">
+    <span class="teacher-name">{{ username }}</span>
+    <img src="/cat.png" alt="Profile" class="profile-img" (click)="toggleDropdown()" />
+    <div *ngIf="dropdownOpen" class="dropdown">
+      <button (click)="goToProfile()">Profile Settings</button>
+      <button (click)="forgotPassword()">Forgot Password</button>
+      <button (click)="logout()">Logout</button>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,11 @@
+<div class="container">
+  <div class="sidebar">
+    <button routerLink="./announcements" routerLinkActive="active">Announcements</button>
+    <button routerLink="./assignment" routerLinkActive="active">Assignments</button>
+    <button (click)="goToPort()">Video Meeting</button>
+  </div>
+
+  <div class="content">
+    <router-outlet></router-outlet>
+  </div>
+</div>

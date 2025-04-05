@@ -1,0 +1,15 @@
+.backdrop-blur {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(5px);
+}
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+/*colour pallete
+gold
+#1D1616	Dark Background
+#D84040	Accent Color (Buttons, Highlights)
+#8E1616	Secondary Accent (Hover, Borders)
+#EEEEEE	Light Text Color
+*/

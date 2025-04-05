@@ -1,0 +1,14 @@
+<div *ngIf="userData">
+  <h1>Profile</h1>
+
+  <form >
+    <label>Name:</label>
+    <input type="text" [(ngModel)]="userData.username" name="username" required />
+    <label>Email:</label>
+    <input type="email" [(ngModel)]="userData.email" name="email" required />
+
+    <p>Registation Number: {{userData.uniqueid}}</p>
+    <p>Role: {{ userRole }}</p>
+    <p>Gender: {{ userData.gender }}</p>
+  </form>
+</div>

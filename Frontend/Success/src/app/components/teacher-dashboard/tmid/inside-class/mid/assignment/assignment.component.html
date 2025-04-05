@@ -1,0 +1,16 @@
+<app-assignment-list></app-assignment-list>
+
+<div class="submission-container">
+  <h2>Submit Assignment</h2>
+
+  <label>Title:</label>
+  <input type="text" [(ngModel)]="title" placeholder="Enter assignment title">
+
+  <label>Description:</label>
+  <textarea [(ngModel)]="description" placeholder="Enter assignment details"></textarea>
+
+  <label>Attach File:</label>
+  <input type="file" (change)="onFileSelected($event)">
+
+  <button (click)="submitAssignment()">Submit</button>
+</div>

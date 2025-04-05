@@ -1,0 +1,19 @@
+<div class="login-container">
+  <div class="login">
+    Welcome to YoYoClassRoom<br>
+    <div class="login-containers">
+      <button (click)="showForm('login')">Login</button>
+      <button (click)="showForm('register')">Register</button>
+    </div>
+
+  </div>
+
+</div>
+
+<div *ngIf="currentForm === 'login'">
+  <app-login></app-login>
+</div>
+
+<div *ngIf="currentForm === 'register'">
+  <app-register></app-register>
+</div>

@@ -1,0 +1,11 @@
+<div *ngIf="announcements.length > 0; else noAnnouncements">
+  <h2>Announcements</h2>
+  <div *ngFor="let announcement of announcements" class="announcement-box">
+    <h3>{{ announcement.title }}</h3>
+    <p>{{ announcement.announcement }}</p>
+  </div>
+</div>
+
+<ng-template #noAnnouncements>
+  <p>No announcements found.</p>
+</ng-template>

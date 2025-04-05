@@ -1,0 +1,26 @@
+.navbar {
+  background: lightgreen;
+  padding: 10px;
+  text-align: right;
+}
+
+.sidebar {
+  width: 200px;
+  float: left;
+  height: 100vh;
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+.sidebar button {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  background: white;
+  border: 1px solid black;
+}
+
+.content {
+  margin-left: 220px;
+  padding: 20px;
+}

@@ -1,0 +1,11 @@
+<div class="create-btn-container">
+  <!-- Create Class Modal -->
+  <div *ngIf="showCreateClass" class="create-class-popup show">
+    <app-create-class></app-create-class>
+  </div>
+
+  <!-- Floating Create Class Button -->
+  <button mat-raised-button color="primary" class="fixed-btn" (click)="toggleCreateClass()">
+    Create Class
+  </button>
+</div>

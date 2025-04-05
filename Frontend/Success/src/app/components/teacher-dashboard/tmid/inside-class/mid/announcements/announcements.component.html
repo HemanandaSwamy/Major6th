@@ -1,0 +1,16 @@
+<div class="announcement-container">
+  <!-- Button to open announcement input -->
+  <button *ngIf="role=='TEACHER'" class="post-btn" (click)="toggleAnnouncement()">Post Announcement</button>
+
+  <!-- Announcement Form -->
+  <div *ngIf="isPosting" class="announcement-form animate-popup">
+    <input type="text" [(ngModel)]="title" placeholder="Enter Title" required />
+    <textarea [(ngModel)]="announcementText" placeholder="Write your announcement..." maxlength="2500"></textarea>
+
+    <div class="char-count">{{ announcementText.length }} / 2500</div>
+
+    <button class="submit-btn" (click)="submitAnnouncement()">Submit</button>
+  </div>
+</div>
+
+<app-retrieve-announcements></app-retrieve-announcements>

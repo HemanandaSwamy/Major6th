@@ -1,0 +1,30 @@
+<div *ngIf="classes.length > 0" class="class-container">
+  <div *ngFor="let classItem of classes; let i = index" class="class-box">
+    <h3 (click)="goInside(classItem)">{{ classItem.className }}</h3>
+  </div>
+</div>
+
+<div *ngIf="classes.length === 0">
+  <p>No classes found for this user.</p>
+</div>
+
+<div class="create-btn-container">
+  <!-- Create Class Modal -->
+  <div *ngIf="showCreateClass" class="create-class-popup show">
+    <app-create-class></app-create-class>
+  </div>
+  <div *ngIf="showJoinClass" class="create-class-popup show">
+    <app-create-class></app-create-class>
+  </div>
+
+
+  <!-- Floating Create Class Button -->
+  <button *ngIf="role=='TEACHER'"mat-raised-button color="primary" class="fixed-btn" (click)="toggleCreateClass()">
+    Create Class
+  </button>
+  <button *ngIf="role=='STUDENT'"mat-raised-button color="primary" class="fixed-btn" (click)="toggleJoinClass()">
+    Join Class
+  </button>
+
+</div>
+

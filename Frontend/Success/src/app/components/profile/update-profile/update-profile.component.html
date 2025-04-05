@@ -1,0 +1,13 @@
+<div *ngIf="userData">
+  <h2>Welcome, {{ userData.username }}</h2>
+
+  <form (ngSubmit)="updateUser()">
+    <label>Email:</label>
+    <input type="email" [(ngModel)]="userData.email" name="email" required />
+
+    <p>Role: {{ userRole }}</p>
+    <p>Gender: {{ userData.gender }}</p>
+
+    <button type="submit">Update Profile</button>
+  </form>
+</div>
